@@ -4,7 +4,7 @@
   "description": "Todo List in ReactJs with Nodejs, JWT, Mysql",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon server.js"
+    "dev": "node init && nodemon server.js"
   },
   "repository": {
     "type": "git",
